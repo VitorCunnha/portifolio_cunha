@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vitor de Oliveira Cunha | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">VITOR<span>CUNHA</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="hero-badge">Estudante de TI & Desenvolvedor</span>
+      <h1 class="hero-title">Olá, eu sou <span class="accent">Vitor</span>.<br>Estou aprendendo TI e Desenvolvimento Web.</h1>
+      <p class="hero-subtitle">
+        Estudante de programação apaixonado por TI e por gente que conta histórias com IA. 
+        Buscando meu primeiro estágio e sempre aprendendo algo novo.
+      </p>
+      <div class="hero-actions">
+        <a href="#projetos" class="btn btn-primary btn-lg">Ver projetos</a>
+        <a href="#contato" class="btn btn-outline btn-lg">Falar comigo</a>
+      </div>
+    </div>
+    <div class="hero-decoration"></div>
+  </header>
+
+  <!-- Sobre -->
+  <section class="section bg-dark" id="sobre">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Sobre <span class="accent">mim</span></h2>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <h3>Quem sou eu</h3>
+          <p>
+            Sou o Vitor, apaixonado por TI, carismático com a galera da área e fã de quem conta histórias com IA. 
+            Gosto muito de ler mangás e moro no Sarandi, zona norte, perto do Leopoldina.
+          </p>
+          <p>
+            Atualmente estudo no 2º ano do ensino médio em uma escola técnica profissionalizante. 
+            Minha meta é sair da escola já com um curso formado, entrar no mercado de trabalho 
+            e retribuir tudo o que minha família sempre fez por mim.
+          </p>
+          <div class="quick-facts">
+            <div class="fact"><span>Sarandi</span> Porto Alegre/RS</div>
+            <div class="fact"><span>2º ano</span> Ensino Médio Técnico</div>
+            <div class="fact"><span>TI</span> Programação e Desenvolvimento</div>
+            <div class="fact"><span>IA</span> Histórias com Inteligência Artificial</div>
+          </div>
+        </div>
+        <div class="sobre-image">
+          <img src="foto.png" alt="Vitor de Oliveira Cunha" class="foto-perfil" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <div class="image-placeholder" style="display:none;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section class="section" id="projetos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Meus <span class="accent">projetos</span></h2>
+        <p class="section-desc">Coisas que estou construindo para aprender e aplicar o que sei.</p>
+      </div>
+
+      <div class="project-card featured">
+        <div class="project-image"></div>
+        <div class="project-info">
+          <span class="project-tag">Projeto em Destaque</span>
+          <h3>Recicla Poa</h3>
+          <p>
+            Projeto em andamento para ajudar na reciclagem e na conscientização ambiental. 
+            Estamos trabalhando nele juntos para trazer uma solução simples e útil para a comunidade. 
+            Um trabalho em equipe que une tecnologia e responsabilidade ambiental.
+          </p>
+          <ul class="project-details">
+            <li><strong>Status:</strong> Em andamento</li>
+            <li><strong>Objetivo:</strong> Reciclagem e conscientização ambiental</li>
+            <li><strong>Equipe:</strong> Projeto em grupo</li>
+            <li><strong>Área:</strong> Meio ambiente + Tecnologia</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech">Em construção</span>
+            <span class="tech">Projeto em grupo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-more">
+        <div class="project-card">
+          <div class="project-image small"></div>
+          <div class="project-info">
+            <h3>Cataloga Mangá</h3>
+            <p>
+              Um site simples para organizar e acompanhar os mangás que estou lendo. 
+              Projeto pequeno para treinar HTML, CSS e JavaScript no dia a dia.
+            </p>
+            <div class="project-tech">
+              <span class="tech">HTML</span>
+              <span class="tech">CSS</span>
+              <span class="tech">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image small"></div>
+          <div class="project-info">
+            <h3>FraseIA</h3>
+            <p>
+              Um experimento simples de IA que gera frases inspiradas em mangás. 
+              Projeto pequeno e divertido para explorar o mundo das histórias com IA.
+            </p>
+            <div class="project-tech">
+              <span class="tech">JavaScript</span>
+              <span class="tech">IA básica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades -->
+  <section class="section bg-dark" id="habilidades">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Habilidades <span class="accent">técnicas</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">&lt;/&gt;</div>
+          <h3>HTML</h3>
+          <p>Estrutura semântica de páginas web.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">&lt;/&gt;</div>
+          <h3>CSS</h3>
+          <p>Estilização e layouts responsivos.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">{ }</div>
+          <h3>JavaScript</h3>
+          <p>Interatividade e lógica de programação.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄</div>
+          <h3>SQL</h3>
+          <p>Manipulação de banco de dados.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>PortuGOL</h3>
+          <p>Linguagem de programação para ensino.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🛠</div>
+          <h3>VSCode</h3>
+          <p>Editor de código do dia a dia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="section" id="contato">
+    <div class="container contato-wrapper">
+      <div class="contato-info">
+        <h2 class="contato-title">Vamos <span class="accent">conversar</span>?</h2>
+        <p class="contato-desc">
+          Se você é professor, empregador ou alguém que quer trocar uma ideia sobre tecnologia, 
+          me chama! Estou buscando meu primeiro estágio e adoro conversar sobre TI.
+        </p>
+        <div class="socials">
+          <a href="https://github.com/VitorCunnha/portifolio_cunha.git" target="_blank">GitHub</a>
+          <a href="mailto:solaroronoazoro63@gmail.com">Email</a>
+          <a href="https://wa.me/5551994681834" target="_blank">WhatsApp</a>
+        </div>
+        <div class="contact-info-extra">
+          <p><strong>Email:</strong> solaroronoazoro63@gmail.com</p>
+          <p><strong>WhatsApp:</strong> (51) 99468-1834</p>
+          <p><strong>Local:</strong> Sarandi, São Paulo/SP</p>
+        </div>
+      </div>
+      <div class="contato-form-wrap">
+        <form class="contato-form" id="contato-form">
+          <div class="form-group">
+            <label>Nome</label>
+            <input type="text" name="nome" required placeholder="Seu nome">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="seu@email.com">
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea name="mensagem" rows="4" required placeholder="Como posso ajudar?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">VITOR<span>CUNHA</span></div>
+      <p>Portfólio pessoal de Vitor de Oliveira Cunha.</p>
+      <p>© 2026 — Feito com carinho.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
